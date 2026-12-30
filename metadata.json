@@ -1,0 +1,6 @@
+{
+  "name": "TV Home",
+  "description": "Apple TV inspired Android TV home screen with Liquid Glass dock, hero carousel, expandable app grid, and silky D-pad focus animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
